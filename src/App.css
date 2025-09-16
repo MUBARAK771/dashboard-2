@@ -1,0 +1,250 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+  background: linear-gradient(120deg, #e0e7ff 0%, #f8fafc 100%);
+  color: #222;
+  width: 100%;
+  height: 100vh;
+}
+
+#root {
+  margin: 48px auto;
+  padding: 2.5rem 2.5rem;
+  text-align: center;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 32px 0 #4f8cff22;
+}
+
+.logo {
+  height: 5em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+  margin-bottom: 1.5em;
+  filter: drop-shadow(0 0 2em #4f8cff55);
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #4f8cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #6a82fbaa);
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 32px 36px;
+  align-items: flex-start;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  justify-content: flex-start;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: row;
+  gap: 36px;
+  width: 100%;
+}
+
+.Name_Container,
+.Email_Container,
+.password-container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-bottom: 0;
+  width: 100%;
+  min-width: 0;
+  flex: 1 1 0;
+}
+
+form > button[type="submit"] {
+  width: 100%;
+  margin-top: 10px;
+  grid-column: 1 / -1;
+}
+
+form label {
+  font-weight: 600;
+  margin-bottom: 7px;
+  color: #2a2e3a;
+  letter-spacing: 0.01em;
+  font-size: 1.08rem;
+}
+
+form input,
+form select {
+  border-radius: 8px;
+  border: 1.5px solid #e0e7ef;
+  padding: 14px 15px;
+  outline: none;
+  width: 100%;
+  font-size: 1.07rem;
+  background: #f7f9fc;
+  transition: border 0.2s, box-shadow 0.2s;
+  margin-top: 2px;
+  margin-bottom: 0;
+  color: #222;
+  box-shadow: 0 1px 3px 0 #4f8cff11;
+}
+
+form input:focus,
+form select:focus {
+  border: 1.5px solid #4f8cff;
+  box-shadow: 0 0 0 2px #4f8cff22;
+  background: #fff;
+}
+
+form input::placeholder {
+  color: #b0b8c9;
+  opacity: 1;
+}
+
+.error_text {
+  color: #e53935;
+  font-size: 0.97em;
+  margin: 4px 0 0 2px;
+  text-align: left;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+button[type="submit"] {
+  margin-top: 10px;
+  padding: 14px 0;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(90deg, #4f8cff 0%, #6a82fb 100%);
+  color: #fff;
+  font-size: 1.12rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, box-shadow 0.18s, transform 0.12s;
+  box-shadow: 0 2px 8px 0 #4f8cff22;
+  letter-spacing: 0.03em;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background: linear-gradient(90deg, #3a6eea 0%, #4f8cff 100%);
+  box-shadow: 0 4px 16px 0 #4f8cff33;
+  transform: translateY(-2px);
+}
+
+button[type="submit"]:disabled {
+  background: #b0b8c9;
+  color: #fff;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.Name_Container,
+.Email_Container,
+.password-container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-bottom: 0;
+  width: 48%;
+  min-width: 220px;
+}
+
+.card {
+  padding: 2em;
+  background: #f7f9fc;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px 0 #4f8cff11;
+}
+
+.read-the-docs {
+  color: #888;
+  font-size: 0.98em;
+  margin-top: 1.5em;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+@media (max-width: 900px) {
+  #root {
+    max-width: 98vw;
+    padding: 1rem 0.2rem;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .card {
+    padding: 1em;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 22px;
+  }
+  .Name_Container,
+  .Email_Container,
+  .password-container {
+    width: 93%;
+    /* min-width: unset; */
+  }
+}
+
+@media (max-width: 600px) {
+  #root {
+    max-width: 98vw;
+    padding: 1rem 0.2rem;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .card {
+    padding: 1em;
+  }
+}
+.Verifyinputs input{
+  background-color: #fff;
+  padding: 15px;
+  border: 1px solid #4f8cff;
+  position: relative;
+  width: 2.5em;
+  height: 2.5em;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  background-color: rgb(204, 203, 245);
+  box-shadow:3px 3px 6px #d1d1d1,;
+  padding-left: 15px;
+  transition: 0.4s ease-in-out;
+}
+.form{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+}
+.Verifyinputs button{
+  outline: none;
+}
+.Verifyinputs{
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+}
